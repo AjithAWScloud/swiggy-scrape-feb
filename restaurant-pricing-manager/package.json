@@ -1,0 +1,32 @@
+{
+  "name": "restaurant-pricing-manager",
+  "version": "1.0.0",
+  "description": "Restaurant Pricing Manager with live competitor data scraping",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "elysia": "^1.0.0",
+    "@elysiajs/cors": "^1.0.0",
+    "@elysiajs/jwt": "^1.0.0",
+    "@elysiajs/cookie": "^0.8.0",
+    "drizzle-orm": "^0.33.0",
+    "postgres": "^3.4.4",
+    "playwright": "^1.40.0",
+    "bcrypt": "^5.1.1",
+    "fuse.js": "^7.0.0",
+    "nanoid": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/bun": "latest",
+    "@types/nodemailer": "^7.0.5",
+    "drizzle-kit": "^0.24.0"
+  }
+}

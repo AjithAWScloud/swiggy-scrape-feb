@@ -1,0 +1,26 @@
+{
+  "name": "swiggy-menu-scraper",
+  "version": "1.0.0",
+  "description": "A robust Playwright-based scraper for Swiggy restaurant menus",
+  "main": "swiggy-scraper.js",
+  "scripts": {
+    "start": "node example.js",
+    "test": "node example.js"
+  },
+  "keywords": [
+    "swiggy",
+    "scraper",
+    "playwright",
+    "menu",
+    "restaurant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "imghash": "^1.1.2",
+    "nodemailer": "^7.0.12",
+    "playwright": "^1.40.0",
+    "sharp": "^0.34.5",
+    "tesseract.js": "^7.0.0"
+  }
+}
